@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>REYZS // PROFILE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader" class="loader-wrap">
+    <canvas id="bootCanvas" class="boot-canvas"></canvas>
+    <div class="boot-scanlines"></div>
+    <div class="boot-vignette"></div>
+    <div class="loader-core" id="loaderCore">
+      <div class="lc-corner lc-tl"></div><div class="lc-corner lc-tr"></div>
+      <div class="lc-corner lc-bl"></div><div class="lc-corner lc-br"></div>
+      <div class="lc-scan"></div>
+      <div class="lc-header">
+        <span class="lc-tag">SYS://REYZS.PROFILE</span>
+        <span class="lc-dot" id="bootDot"></span>
+      </div>
+      <div class="lc-logo-wrap">
+        <h1 class="lc-logo" id="bootLogo">REYZS</h1>
+        <div class="lc-logo-glitch" aria-hidden="true">REYZS</div>
+        <div class="lc-logo-glitch2" aria-hidden="true">REYZS</div>
+      </div>
+      <div class="lc-terminal" id="bootTerminal">
+        <div class="lct-line" id="tl1"><span class="lct-prompt">&gt;&gt;</span> <span id="tl1txt"></span><span class="lct-cur"></span></div>
+        <div class="lct-line" id="tl2"><span class="lct-prompt">&gt;&gt;</span> <span id="tl2txt"></span><span class="lct-cur"></span></div>
+        <div class="lct-line" id="tl3"><span class="lct-prompt">&gt;&gt;</span> <span id="tl3txt"></span><span class="lct-cur"></span></div>
+        <div class="lct-line" id="tl4"><span class="lct-prompt">&gt;&gt;</span> <span id="tl4txt"></span><span class="lct-cur"></span></div>
+        <div class="lct-line" id="tl5"><span class="lct-prompt">&gt;&gt;</span> <span id="tl5txt"></span><span class="lct-cur active"></span></div>
+      </div>
+      <div class="lc-bar-wrap">
+        <div class="lc-bar-label"><span id="barLabel">INITIALIZING</span><span id="barPct">0%</span></div>
+        <div class="lc-bar-track"><div class="lc-bar-fill" id="barFill"></div><div class="lc-bar-glow" id="barGlow"></div></div>
+        <div class="lc-bar-segments"></div>
+      </div>
+      <div class="lc-bottom">
+        <span class="lc-status" id="bootStatus">● SECURE WEBSITE OPEN</span>
+        <button class="lc-skip" id="skipBtn" type="button">[ SKIP ]</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="bgCanvas" class="bg-canvas"></canvas>
+  <div class="bg-grid"></div>
+  <div class="bg-noise"></div>
+  <div class="bg-scan"></div>
+  <div class="bg-vignette"></div>
+
+  <header class="topbar" id="topbar">
+    <button class="mobile-menu-btn" id="mobileMenuBtn" type="button">☰</button>
+    <div class="tb-brand">
+      <div class="tb-indicator"></div>
+      <span class="tb-name">REYZS</span>
+      <span class="tb-slash">//</span>
+      <span class="tb-sub">PROFILE</span>
+    </div>
+    <nav class="tb-nav">
+      <a class="tb-link" data-scroll="information">INFO</a>
+      <a class="tb-link" data-scroll="access">ACCESS</a>
+      <a class="tb-link" href="#pricing">LIST</a>
+      <a class="tb-link" href="#donation">DONATE</a>
+    </nav>
+    <button class="tb-theme" id="themeToggle" type="button">
+      <span id="themeLabel">◐ DARK</span>
+    </button>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero-section reveal">
+      <div class="hero-decor" aria-hidden="true">
+        <span class="hd-line hd-h"></span><span class="hd-line hd-v"></span>
+        <span class="hd-cross hd-tl"></span><span class="hd-cross hd-br"></span>
+        <div class="hd-circle"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">// IDENTITY PROFILE — ACTIVE</p>
+        <div class="hero-name-wrap">
+          <h1 class="hero-name" data-text="REYZS">REYZS</h1>
+          <div class="hn-glitch-a" aria-hidden="true">REYZS</div>
+          <div class="hn-glitch-b" aria-hidden="true">REYZS</div>
+          <div class="hn-glitch-c" aria-hidden="true">REYZS</div>
+          <div class="hn-scanbar" aria-hidden="true"></div>
+          <div class="hn-particles" aria-hidden="true"></div>
+        </div>
+        <p class="hero-sub">IS THE KING</p>
+        <p class="hero-desc">Welcome to my profile. You are now connected to a secure information.</p>
+        <div class="hero-btns">
+          <a class="btn btn-ghost" data-scroll="information">View Information</a>
+          <a class="btn btn-primary" data-scroll="access">Open Access</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-hidden="true">
+        <div class="hs-item"><span class="hs-val">13</span><span class="hs-key">AGE</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-val">ID</span><span class="hs-key">NATION</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-val dot-pulse">●</span><span class="hs-key">ONLINE</span></div>
+      </div>
+    </section>
+
+    <!-- INFORMATION -->
+    <section id="information" class="panel reveal">
+      <div class="panel-header">
+        <div class="ph-tag">01</div>
+        <h2 class="ph-title">INFORMATION</h2>
+        <div class="ph-line"></div>
+      </div>
+      <div class="info-grid">
+        <div class="info-card"><span class="ic-key">NICKNAME</span><span class="ic-val">Reyzs</span><div class="ic-bar"></div></div>
+        <div class="info-card"><span class="ic-key">AGE</span><span class="ic-val">13 Years Old</span><div class="ic-bar"></div></div>
+        <div class="info-card"><span class="ic-key">LOCATION</span><span class="ic-val">Indonesia · Pontianak</span><div class="ic-bar"></div></div>
+        <div class="info-card"><span class="ic-key">STATUS</span><span class="ic-val ic-online"><span class="pulse-ring"></span>Online</span><div class="ic-bar"></div></div>
+      </div>
+    </section>
+
+    <!-- ACCESS / LINKS -->
+    <section id="access" class="panel reveal">
+      <div class="panel-header">
+        <div class="ph-tag">02</div>
+        <h2 class="ph-title">LINK / ACCESS SOCIAL MEDIA</h2>
+        <div class="ph-line"></div>
+      </div>
+      <div class="link-list">
+        <a class="link-item" href="https://sociabuzz.com/reyvendozs" target="_blank" rel="noopener">
+          <span class="li-icon">◈</span><span class="li-label">Donate Link</span><span class="li-sub">sociabuzz.com/reyvendozs</span><span class="li-arrow">→</span>
+        </a>
+        <a class="link-item" href="https://wa.me/6289605701093" target="_blank" rel="noopener">
+          <span class="li-icon">◈</span><span class="li-label">WhatsApp</span><span class="li-sub">Direct Message</span><span class="li-arrow">→</span>
+        </a>
+        <a class="link-item" href="https://www.instagram.com/reyvendozs?igsh=eTdqZWJsY3M5d2Ni" target="_blank" rel="noopener">
+          <span class="li-icon">◈</span><span class="li-label">Instagram</span><span class="li-sub">@reyvendozs</span><span class="li-arrow">→</span>
+        </a>
+        <a class="link-item" href="https://discord.gg/5qy8Mqck9G" target="_blank" rel="noopener">
+          <span class="li-icon">◈</span><span class="li-label">Discord Server</span><span class="li-sub">Join Community</span><span class="li-arrow">→</span>
+        </a>
+        <a class="link-item" href="https://discord.com/users/834033486108950528" target="_blank" rel="noopener">
+          <span class="li-icon">◈</span><span class="li-label">Discord Profile</span><span class="li-sub">Direct Contact</span><span class="li-arrow">→</span>
+        </a>
+        <a class="link-item" href="https://www.tiktok.com/@reyvendozs_?_r=1&_t=ZS-952OayZGWI9" target="_blank" rel="noopener">
+          <span class="li-icon">◈</span><span class="li-label">TikTok / Gameplay</span><span class="li-sub">@reyvendozs_</span><span class="li-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ALL LIST / PRICING -->
+    <section id="pricing" class="panel reveal">
+      <div class="panel-header">
+        <div class="ph-tag">03</div>
+        <h2 class="ph-title">ALL LIST PACKAGE
+        <div class="ph-line"></div>
+      </div>
+      <p class="panel-desc">Choose your desired package, then proceed to the donation or paymentpage.</p>
+      <div class="price-grid">
+
+        <!-- TIER 01 — RECRUIT CIRCLE — POPULAR -->
+        <article class="price-card price-featured">
+          <div class="pc-corner pc-tl"></div><div class="pc-corner pc-br"></div>
+          <div class="pc-glow-ring"></div>
+          <div class="pc-badge">POPULAR</div>
+          <p class="pc-tag">TIER 01</p>
+          <h3 class="pc-name">RECRUIT CIRCLE</h3>
+          <div class="pc-price">Rp 50.000</div>
+          <ul class="pc-list">
+            <li>Full Main & On time</li>
+            <li>Permanent</li>
+            <li>Fix Win & Always MVP</li>
+          </ul>
+          <a href="#donation" class="btn btn-primary btn-full">Order Now</a>
+        </article>
+
+        <!-- TIER 02 — SET PC / LAPTOP -->
+        <article class="price-card">
+          <div class="pc-corner pc-tl"></div><div class="pc-corner pc-br"></div>
+          <div class="pc-glow-ring"></div>
+          <p class="pc-tag">TIER 02</p>
+          <h3 class="pc-name">SET PC / LAPTOP</h3>
+          <div class="pc-price">Rp 50.000</div>
+          <ul class="pc-list">
+            <li>Remote Installation (Ultraviewer)</li>
+            <li>Optimizer</li>
+            <li>Sensitivity &amp; Tweaks</li>
+          </ul>
+          <a href="#donation" class="btn btn-ghost btn-full">Order Now</a>
+        </article>
+
+        <!-- TIER 03 — JOKI / CARRY -->
+        <article class="price-card">
+          <div class="pc-corner pc-tl"></div><div class="pc-corner pc-br"></div>
+          <div class="pc-glow-ring"></div>
+          <p class="pc-tag">TIER 03</p>
+          <h3 class="pc-name">JOKI / GENDONG ISIAN & LAGA</h3>
+          <div class="pc-price">Private Only</div>
+          <ul class="pc-list">
+            <li>Fix Win</li>
+            <li>No Troll</li>
+            <li>On Mic / Discord</li>
+          </ul>
+          <a href="#donation" class="btn btn-ghost btn-full">Order Now</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- DONATION / QRIS -->
+    <section id="donation" class="panel reveal">
+      <div class="panel-header">
+        <div class="ph-tag">04</div>
+        <h2 class="ph-title">QRIS / DONATION</h2>
+        <div class="ph-line"></div>
+      </div>
+      <div class="qris-wrap">
+        <div class="qris-img-box">
+          <div class="qib-frame">
+            <div class="qib-corner qib-tl"></div><div class="qib-corner qib-tr"></div>
+            <div class="qib-corner qib-bl"></div><div class="qib-corner qib-br"></div>
+            <img id="qrisImage" class="qris-img" src="https://user9997.na.imgto.link/public/20260430/1004633195.avif" alt="QRIS REYZS">
+          </div>
+          <button id="downloadQris" class="btn btn-ghost btn-full" style="margin-top:12px">⬇ Save QRIS Image</button>
+        </div>
+        <div class="qris-info-box">
+          <div class="qib-label">DIRECT DONATE</div>
+          <p class="qib-desc">Click the button below to donate directly via Sociabuzz.</p>
+          <a class="btn btn-primary btn-full" href="https://sociabuzz.com/reyvendozs" target="_blank" rel="noopener">Open Sociabuzz →</a>
+          <a class="qib-link" href="https://sociabuzz.com/reyvendozs" target="_blank" rel="noopener">sociabuzz.com/reyvendozs</a>
+          <!-- SEND PROOF BUTTON -->
+          <button class="btn btn-proof btn-full" id="sendProofBtn" type="button">
+            <span>📤</span> Send Proof of Transfer
+          </button>
+          <div class="qib-sys">
+            <span>SYS STATUS:</span>
+            <span class="dot-pulse">● PAYMENT NODE ACTIVE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DANA & GOPAY -->
+      <div class="ewallet-wrap">
+        <div class="ew-label">// TRANSFER VIA E-WALLET</div>
+        <div class="ewallet-cards">
+
+          <div class="ew-card">
+            <div class="ew-icon-wrap ew-dana">
+              <svg viewBox="0 0 40 40" fill="none" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="10" fill="#108EE9"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="13" font-weight="bold" font-family="Arial">DANA</text>
+              </svg>
+            </div>
+            <div class="ew-info">
+              <span class="ew-name">DANA</span>
+              <span class="ew-number">0896-0570-1093</span>
+              <span class="ew-holder">PUTRI ANGGIYNA</span>
+            </div>
+            <button class="ew-copy" data-copy="089605701093" type="button" title="Copy number">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+              <span>COPY</span>
+            </button>
+          </div>
+
+          <div class="ew-card">
+            <div class="ew-icon-wrap ew-gopay">
+              <svg viewBox="0 0 40 40" fill="none" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="10" fill="#00AED6"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="9.5" font-weight="bold" font-family="Arial">GoPay</text>
+              </svg>
+            </div>
+            <div class="ew-info">
+              <span class="ew-name">GOPAY</span>
+              <span class="ew-number">0896-0570-1093</span>
+              <span class="ew-holder">REYVENDOZS / REYZS</span>
+            </div>
+            <button class="ew-copy" data-copy="089605701093" type="button" title="Copy number">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+              <span>COPY</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- QRIS MODAL -->
+  <div id="qrisModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-box">
+      <div class="mb-corner mb-tl"></div><div class="mb-corner mb-tr"></div>
+      <div class="mb-corner mb-bl"></div><div class="mb-corner mb-br"></div>
+      <div class="mb-header">
+        <span>QRIS PAYMENT CODE</span>
+        <button id="closeModal" class="mb-close" type="button">✕</button>
+      </div>
+      <img src="https://user9997.na.imgto.link/public/20260430/1004633195.avif" alt="QRIS Full View" class="mb-img">
+    </div>
+  </div>
+
+  <!-- SEND PROOF MODAL -->
+  <div id="proofModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="proofBackdrop"></div>
+    <div class="modal-box proof-modal-box">
+      <div class="mb-corner mb-tl"></div><div class="mb-corner mb-tr"></div>
+      <div class="mb-corner mb-bl"></div><div class="mb-corner mb-br"></div>
+      <div class="mb-header">
+        <span>📤 SEND PROOF OF TRANSFER</span>
+        <button id="closeProofModal" class="mb-close" type="button">✕</button>
+      </div>
+      <p class="proof-desc">Choose a platform to send your payment proof directly to Reyzs:</p>
+      <div class="proof-options">
+
+        <a class="proof-option" href="https://wa.me/6289605701093?text=Hi%20Reyzs%2C%20here%20is%20my%20payment%20proof%20for%20order." target="_blank" rel="noopener">
+          <div class="po-icon-wrap po-wa">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="po-text">
+            <span class="po-label">WhatsApp</span>
+            <span class="po-sub">+62 896-0570-1093</span>
+          </div>
+          <span class="po-arrow">→</span>
+        </a>
+
+        <a class="proof-option" href="https://discord.com/users/834033486108950528" target="_blank" rel="noopener">
+          <div class="po-icon-wrap po-dc">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028 14.09 14.09 0 001.226-1.994.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03z"/></svg>
+          </div>
+          <div class="po-text">
+            <span class="po-label">Discord</span>
+            <span class="po-sub">Direct Message Profile</span>
+          </div>
+          <span class="po-arrow">→</span>
+        </a>
+
+        <a class="proof-option" href="https://www.instagram.com/reyvendozs?igsh=eTdqZWJsY3M5d2Ni" target="_blank" rel="noopener">
+          <div class="po-icon-wrap po-ig">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+          <div class="po-text">
+            <span class="po-label">Instagram</span>
+            <span class="po-sub">@reyvendozs</span>
+          </div>
+          <span class="po-arrow">→</span>
+        </a>
+
+      </div>
+      <p class="proof-note">// After sending, please wait for confirmation from Reyzs.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span class="ft-line"></span>
+    <p>REYZS <span class="ft-sep">//</span> INFORMATION PROFILE <span class="ft-sep">//</span> <span class="dot-pulse">● ONLINE</span></p>
+    <span class="ft-line"></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
